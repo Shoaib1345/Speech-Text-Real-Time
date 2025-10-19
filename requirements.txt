@@ -1,0 +1,10 @@
+streamlit==1.26.0
+streamlit-webrtc==0.49.0
+openai-whisper
+torch==2.0.1
+numpy
+googletrans==4.0.0-rc1
+soundfile
+pydub
+sounddevice
+ffmpeg-python
